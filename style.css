@@ -1,0 +1,45 @@
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff5f7;
+        }
+
+        header {
+            background-color: #ff4d88;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #ff4d88;
+        }
+
+        .container {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .produto {
+            background-color: white;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 10px;
+            display: inline-block;
+            width: 200px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .produto img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #ff4d88;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }           
